@@ -1,9 +1,9 @@
-<!-- translated-from: README.md @ 4826ee1853c8 -->
+<!-- translated-from: README.md @ e660345ba75e -->
 <div align="center">
 
-<img src="../media/logo.png" alt="Mika" width="88" />
+<img src="../media/logo.svg" alt="DIPANGKAR" width="104" />
 
-# Mika
+# DIPANGKAR
 
 **O assistente de IA que mora no seu celular: diga uma frase e ele resolve tudo em segundo plano.**
 
