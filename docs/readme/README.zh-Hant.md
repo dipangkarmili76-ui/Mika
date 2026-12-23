@@ -1,10 +1,10 @@
-<!-- translated-from: README.md @ 4826ee1853c8 -->
+<!-- translated-from: README.md @ e660345ba75e -->
 
 <div align="center">
 
-<img src="../media/logo.png" alt="Mika" width="88" />
+<img src="../media/logo.svg" alt="DIPANGKAR" width="104" />
 
-# Mika
+# DIPANGKAR
 
 **住在你手機裡的 AI 助理：說一句話，它在背景把事情辦好。**
 
