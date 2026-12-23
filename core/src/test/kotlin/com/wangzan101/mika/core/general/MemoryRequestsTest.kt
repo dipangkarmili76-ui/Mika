@@ -696,7 +696,7 @@ class MemoryRequestsTest {
         assertTrue("找不到 ${res.canonicalPath}", res.isDirectory)
         val ui = res.listFiles().orEmpty().map { it.name }.filter { it.startsWith("values-") }
             .map { it.removePrefix("values-").removePrefix("b+").substringBefore('+').substringBefore("-r") }
-            .filter { it.length in 2..3 }
+            .filter { it.matches(Regex("[A-Za-z]{2,3}")) }
             .map { if (it == "in") "id" else it }
             .toSet() + "en"
         assertEquals(ui.sorted(), MemoryRequests.languages.distinct().sorted())
