@@ -12,11 +12,11 @@ This roadmap separates the current inherited Mika foundation from planned DIPANG
 - [x] Add DIPANGKAR repository logo and banner.
 - [x] Add visual identity guidelines.
 - [x] Update repository overview and Android launcher app label.
-- [ ] Review all user-visible app strings and onboarding screens for consistent DIPANGKAR branding.
-- [ ] Replace launcher icon and verify adaptive icon behavior on Android.
-- [ ] Add and verify a branded splash screen.
+- [x] Update the primary English in-app strings and onboarding-facing labels to DIPANGKAR; keep upstream/legal attribution intact.
+- [x] Replace the adaptive launcher mark and themed icon artwork with the DIPANGKAR orbital identity.
+- [x] Add a branded launch background and Android 12+ system splash theme; device visual verification remains pending.
 - [ ] Capture genuine screenshots from a successfully built app.
-- [ ] Publish a tested, versioned release APK with checksums and release notes.
+- [ ] Publish a tested, versioned release APK with checksums and release notes (pending successful CI and release signing).
 
 ## Product development
 - [ ] Review and refine the mobile UI while preserving existing agent functionality.
