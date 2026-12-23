@@ -2,6 +2,8 @@
 
 <img src="docs/media/logo.svg" alt="DIPANGKAR" width="104" />
 
+<img src="docs/media/banner.svg" alt="DIPANGKAR — Your phone. Your AI assistant. Your control." width="100%" />
+
 # DIPANGKAR
 
 ### Your phone. Your AI assistant. Your control.
