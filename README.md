@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/logo.png" alt="DIPANGKAR" width="104" />
+<img src="docs/media/logo.svg" alt="DIPANGKAR" width="104" />
 
 # DIPANGKAR
 
