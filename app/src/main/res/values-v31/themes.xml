@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Mika" parent="@style/Theme.Mika">
+    <style name="Theme.Mika">
         <item name="android:windowSplashScreenBackground">#101522</item>
         <item name="android:windowSplashScreenAnimatedIcon">@drawable/mika_launcher_foreground</item>
         <item name="android:windowSplashScreenIconBackgroundColor">#101522</item>
