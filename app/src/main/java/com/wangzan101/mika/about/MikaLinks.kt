@@ -2,9 +2,9 @@ package com.wangzan101.mika.about
 
 import java.net.URLEncoder
 
-/** Mika 对外的地址都在这里:仓库、问题、检查更新用的两个来源。换地址只改这一处。 */
+/** DIPANGKAR public project links: repository, feedback, and update source. */
 object MikaLinks {
-    const val REPO = "https://github.com/wangzan101/Mika"
+    const val REPO = "https://github.com/dipangkarmili76-ui/dipangkar1"
     const val REPO_LABEL = "github.com/wangzan101/Mika"
     const val README = "$REPO#readme"
     const val RELEASES = "$REPO/releases"
@@ -27,10 +27,10 @@ object MikaLinks {
     /** 问题模板 .github/ISSUE_TEMPLATE/bug_report.yml;仓库关了空白问题,反馈必须指向模板。 */
     const val BUG_TEMPLATE = "bug_report.yml"
 
-    /** 预先填进问题模板的字段(键是模板里的字段 id):Mika 版本、机型、安卓版本。 */
+    /** 预先填进问题模板的字段(键是模板里的字段 id):DIPANGKAR 版本、机型、安卓版本。 */
     fun issueFields(d: Device): Map<String, String> {
         return linkedMapOf(
-            "mika-version" to "${d.versionName} (${d.build})",
+            "dipangkar-version" to "${d.versionName} (${d.build})",
             "model" to com.wangzan101.mika.core.device.DeviceIdentity.modelName(d.manufacturer, d.model),
             "system" to "${d.androidRelease} (SDK ${d.sdk})",
         )
