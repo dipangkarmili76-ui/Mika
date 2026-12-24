@@ -1,4 +1,4 @@
-<!-- translated-from: README.md @ 517bca8fd55d -->
+<!-- translated-from: README.md @ e07afa1514f7 -->
 
 <div align="center">
 
@@ -10,12 +10,12 @@
 
 Eplerni meshghulat qilish, tor körüsh, kod ijra qilish, resim we sin hasil qilish, tëlëfon qobul qilish we tëlëfon qilish, tëlëfon sanliq melumatlirini oqush we yëzish qatarliqlarning hemmisini qilalaydu. U körünmeydighan arqa supa ëkranida ishleydu, siz tëlëfoningizni adettikidek ishlitiwërisiz.
 
-<a href="https://github.com/wangzan101/Mika/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/download.ug-Latn.dark.svg" /><img src="../media/readme/download.ug-Latn.light.svg" height="102" alt="APK chüshürüsh" /></picture></a>&nbsp;<a href="https://github.com/wangzan101/Mika"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star.ug-Latn.dark.svg" /><img src="../media/readme/star.ug-Latn.light.svg" height="102" alt="Star" /></picture></a>
+<a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/download.ug-Latn.dark.svg" /><img src="../media/readme/download.ug-Latn.light.svg" height="102" alt="APK chüshürüsh" /></picture></a>&nbsp;<a href="https://github.com/dipangkarmili76-ui/dipangkar1"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star.ug-Latn.dark.svg" /><img src="../media/readme/star.ug-Latn.light.svg" height="102" alt="Star" /></picture></a>
 
 <sub>Android 10+ · Ochuq kodluq we heqsiz · Mulazimëtir yoq · Root kërek emes</sub><br/>
 <sub><a href="#üch-qedemde-bashlash">Üch qedemde bashlash ↓</a> · <a href="../README.md">Höjjetler</a></sub>
 
-<a href="https://github.com/wangzan101/Mika"><img src="https://img.shields.io/github/stars/wangzan101/Mika?style=flat&logo=github&label=Star&color=FFD700" alt="Star" /></a> <a href="https://github.com/wangzan101/Mika/releases"><img src="https://img.shields.io/github/downloads/wangzan101/Mika/total?label=downloads&color=2ea043" alt="Chüshürülüsh sani" /></a> <a href="https://github.com/wangzan101/Mika/releases/latest"><img src="https://img.shields.io/github/v/release/wangzan101/Mika?include_prereleases&label=version" alt="Neshr" /></a> <a href="https://trendshift.io/repositories/326940#achievements"><img src="https://img.shields.io/badge/Trendshift-%231%20Kotlin%20daily%20%26%20weekly-555" alt="Trendshift" /></a>
+<a href="https://github.com/dipangkarmili76-ui/dipangkar1"><img src="https://img.shields.io/github/stars/wangzan101/DIPANGKAR?style=flat&logo=github&label=Star&color=FFD700" alt="Star" /></a> <a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases"><img src="https://img.shields.io/github/downloads/wangzan101/DIPANGKAR/total?label=downloads&color=2ea043" alt="Chüshürülüsh sani" /></a> <a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest"><img src="https://img.shields.io/github/v/release/wangzan101/DIPANGKAR?include_prereleases&label=version" alt="Neshr" /></a> <a href="https://trendshift.io/repositories/326940#achievements"><img src="https://img.shields.io/badge/Trendshift-%231%20Kotlin%20daily%20%26%20weekly-555" alt="Trendshift" /></a>
 
 <img src="../media/readme/hero.webp" width="100%" alt="Mukani tonushturush kartoni: awwal Muka belgisi we «Tëlëfoningizda yashaydighan AI yardemchi» dëgen xet chiqidu; andin «Etraptiki üch sütlük chay dukinini sëlishturup jedwel qilip ber» dep bir ëghiz dëyilidu, siz tëlëfoningizni adettikidek körüwërisiz, Muka arqa supa ëkranida tamaq yetküzüsh epini ëchip dukanlarning bahasini bir-birlep sëlishturup, jedwel qilip söhbetke qayturidu; uningdin këyin heqiqiy tëlëfonda ëlin'ghan üch ëkran sini: torda ikki tëlëfonni sëlishturup jedwel qilish, 小红书 tiki tizimlikke qarap 大众点评 te üch dukanni saqliwëlish, hësabat talonigha qarap chiqim di'agrammisi sizish; axirida u qilalaydighan sekkiz türlük ish" />
 
@@ -64,7 +64,7 @@ Bir ëghiz dësingizla bolidu. Töwendikilerning hemmisi sinaq tëlëfonida ëli
 <tr>
 <td align="center" valign="top"><img src="../media/readme/phone-auto-answer.webp" width="220" alt="AI tëlëfonining qobul qilish bëti: kelgen chaqiriqni aptomatik qobul qilish teyyar turuwatidu, qobul qilish da'irisi, qobul qilishtin burunqi kütüsh waqti, hemishe özingiz qobul qilidighanlar, bashlinish sözi we AI gha tapilaydighan geplerni tengshigili bolidu" /><br/><b>Kelgen chaqiriqni u sizning orningizda qobul qilidu, ish bëjirish tëlëfonini u sizning orningizda qilidu</b><br/><sub>Tëlëfon üzülgendin këyin sizge qisqiche mezmun we qilidighan ishlarni bëridu</sub></td>
 <td align="center" valign="top"><img src="../media/readme/data-app-usage.webp" width="220" alt="«Yëqinqi 7 künde men eng köp ishletken epler qaysilar» dep soraysiz, Muka tëlëfonning ishlitish waqtini biwasite oqup, bir qanche sëkuntta ret tertipini chiqiridu" /><br/><b>«Yëqinqi 7 künde men eng köp ishletken epler qaysilar?»</b><br/><sub>Epni achmayla, bir qanche sëkuntta ret tertipini chiqiridu</sub></td>
-<td align="center" valign="top"><img src="../media/readme/auto-daily-issues.webp" width="220" alt="«Her küni etigen sa'et 8 de GitHub tiki wangzan101/Mika da yëngi ëchilghan issue largha qarap, bug larni tallap tertipke tizip manga ewet» deysiz, Muka tertipke tizish qa'idisini bëkitip, qerellik wezipining her küni 08:00 de ijra bolidighanliqini jezmleydu" /><br/><b>«Her küni sa'et 8 de yëngi ëchilghan issue largha qarap, bug larni tallap tertipke tiz»</b><br/><sub>Qerellik wezipe qurup, waqti kelgende özi ijra qilidu</sub></td>
+<td align="center" valign="top"><img src="../media/readme/auto-daily-issues.webp" width="220" alt="«Her küni etigen sa'et 8 de GitHub tiki wangzan101/DIPANGKAR da yëngi ëchilghan issue largha qarap, bug larni tallap tertipke tizip manga ewet» deysiz, Muka tertipke tizish qa'idisini bëkitip, qerellik wezipining her küni 08:00 de ijra bolidighanliqini jezmleydu" /><br/><b>«Her küni sa'et 8 de yëngi ëchilghan issue largha qarap, bug larni tallap tertipke tiz»</b><br/><sub>Qerellik wezipe qurup, waqti kelgende özi ijra qilidu</sub></td>
 </tr>
 </table>
 
@@ -83,22 +83,22 @@ Mundaqmu dësingiz bolidu:
 
 <table>
 <tr>
-<td align="center" width="26%"><img src="../media/readme/remote-wechat.webp" width="180" alt="Ündidarda Mukagha «GitHub tiki wangzan101/Mika ambirining hazir qanche star barliqigha qarap, ëkran kesmisini manga ewet» dep yazisiz, Muka arqa supida tekshürüp bolup, tëkist we ëkran kesmisini ündidargha qayturidu" /><br/><b>Sirtta bolsingiz, ündidarda bir ëghiz yëzip qoyung</b><br/><sub>Netije ündidargha qayturulidu; Feishu dimu oxshash</sub></td>
+<td align="center" width="26%"><img src="../media/readme/remote-wechat.webp" width="180" alt="Ündidarda Mukagha «GitHub tiki wangzan101/DIPANGKAR ambirining hazir qanche star barliqigha qarap, ëkran kesmisini manga ewet» dep yazisiz, Muka arqa supida tekshürüp bolup, tëkist we ëkran kesmisini ündidargha qayturidu" /><br/><b>Sirtta bolsingiz, ündidarda bir ëghiz yëzip qoyung</b><br/><sub>Netije ündidargha qayturulidu; Feishu dimu oxshash</sub></td>
 <td align="center" width="74%"><img src="../media/readme/remote-computer.webp" width="700" alt="Sol terepte kompyutërdiki Claude bir ëghiz gep bilen ish tapshuridu, ong terepte tëlëfondiki Muka arqa supa ëkranida 汽车之家 ni ëchip SUV sëtilish ret tertipini tekshüridu, netije kompyutërgha qaytidu" /><br/><b>Kompyutërdiki AI yardemchimu ish tapshuralaydu</b><br/><sub>Claude Code yaki Codex qa bir ëghiz dësingizla, ish tëlëfonda bashlinidu (<a href="../computer.md">Mukani kompyutërdin ishlitish</a>)</sub></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<th colspan="2" align="center">🤖 Any AI product can call Mika</th>
+<th colspan="2" align="center">🤖 Any AI product can call DIPANGKAR</th>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-doubao.webp" width="360" alt="In Doubao, say &quot;use Mika MCP, open Settings and look up this phone's model&quot;; Mika opens Settings in the background and replies with the model, system, chip, memory and storage" /><br/><b>Doubao</b><br/><sub>"Open Settings and tell me this phone's model"</sub></td>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-workbuddy.webp" width="360" alt="In WorkBuddy, say &quot;use Mika MCP to open Xiaohongshu and see what's there&quot;; Mika opens the app and lists the posts on the feed" /><br/><b>WorkBuddy</b><br/><sub>"Open Xiaohongshu and see what's there"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-doubao.webp" width="360" alt="In Doubao, say &quot;use DIPANGKAR MCP, open Settings and look up this phone's model&quot;; DIPANGKAR opens Settings in the background and replies with the model, system, chip, memory and storage" /><br/><b>Doubao</b><br/><sub>"Open Settings and tell me this phone's model"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-workbuddy.webp" width="360" alt="In WorkBuddy, say &quot;use DIPANGKAR MCP to open Xiaohongshu and see what's there&quot;; DIPANGKAR opens the app and lists the posts on the feed" /><br/><b>WorkBuddy</b><br/><sub>"Open Xiaohongshu and see what's there"</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-today.webp" width="180" alt="In Today, say &quot;open the first three jobs and just say hi&quot;; Mika opens each job on the app, greets the recruiter and moves on, then reports all three as delivered" /><br/><b>Today</b><br/><sub>"Open the first three jobs and say hi"</sub></td>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-manus.webp" width="180" alt="In Manus, ask to send a message to a test group; Mika opens WeChat, finds the group, sends the message and confirms it appeared" /><br/><b>Manus</b><br/><sub>"Send a message to the test group on WeChat"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-today.webp" width="180" alt="In Today, say &quot;open the first three jobs and just say hi&quot;; DIPANGKAR opens each job on the app, greets the recruiter and moves on, then reports all three as delivered" /><br/><b>Today</b><br/><sub>"Open the first three jobs and say hi"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-manus.webp" width="180" alt="In Manus, ask to send a message to a test group; DIPANGKAR opens WeChat, finds the group, sends the message and confirms it appeared" /><br/><b>Manus</b><br/><sub>"Send a message to the test group on WeChat"</sub></td>
 </tr>
 </table>
 
@@ -110,14 +110,14 @@ Mundaqmu dësingiz bolidu:
 
 ## Üch qedemde bashlash
 
-1. **Ornitish**: [Releases](https://github.com/wangzan101/Mika/releases/latest) tin APK ni chüshürüng.
+1. **Ornitish**: [Releases](https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest) tin APK ni chüshürüng.
 2. **Modël ulash**: tengshek › modël dëgen yerge bir API Key toldurung, yaki ChatGPT, xAI, OpenRouter hësabati bilen biwasite kiring ([modël we kirish](../models.md)). Modël heqqi mulazimet teminligüchining bahasi boyiche hësablinidu, Muka özi pul almaydu.
 3. **Eplerni meshghulat qildurush**: tengshektiki «Tëlëfon meshghulatini tengshesh» yëtekchisi boyiche, tëlëfonda simsiz sazlashni bir qëtim jüpleng ([tengshesh qollanmisi](../setup-guide.md)). Peqet söhbetlishish, tor körüsh we höjjet bir terep qilish üchünla ishletsingiz, bu qedemni atlap ötsingiz bolidu.
 
 Andin mundaq dep bëqing: «Ete etigen 9:40 we 10:00 ge qongghuraqliq sa'et toghrilap ber».
 
 > 💡 Yëningizda kompyutër barmu? Töwendiki jümlini kompyutërdiki AI yardemchige ewetsingiz, u sizge ornitip bëridu:<br/>
-> `请按 https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.md 的步骤，帮我把 Mika 安装到通过 USB 连着的安卓手机上。`
+> `请按 https://github.com/dipangkarmili76-ui/dipangkar1/blob/main/docs/install-with-agent.md 的步骤，帮我把 DIPANGKAR 安装到通过 USB 连着的安卓手机上。`
 
 ## Yene bularmu bar
 
@@ -154,7 +154,7 @@ Aldin tengshelgen mulazimet teminligüchilerning toluq tizimliki we «Özi belgi
 
 ## Qaysi tëlëfonlarda ishletkili bolidu
 
-Android 10 din bashlap söhbetlishish, tor körüsh we höjjet bir terep qilishqa bolidu; eplerni meshghulat qilish üchün Android 12 kërek, **Android 14+ tewsiye qilinidu**. Tëlëfoningizning mas këlidighan-kelmeydighanliqini bilmemsiz? Tengshek › tëlëfon meshghulati › **maslishishchanliqni özini tekshürüsh** ni ijra qiling, bir minuttek waqitta tügeydu, netijini bir chëkipla [bizge inkas qilsingiz](https://github.com/wangzan101/Mika/issues/new?template=device-report.yml) bolidu.
+Android 10 din bashlap söhbetlishish, tor körüsh we höjjet bir terep qilishqa bolidu; eplerni meshghulat qilish üchün Android 12 kërek, **Android 14+ tewsiye qilinidu**. Tëlëfoningizning mas këlidighan-kelmeydighanliqini bilmemsiz? Tengshek › tëlëfon meshghulati › **maslishishchanliqni özini tekshürüsh** ni ijra qiling, bir minuttek waqitta tügeydu, netijini bir chëkipla [bizge inkas qilsingiz](https://github.com/dipangkarmili76-ui/dipangkar1/issues/new?template=device-report.yml) bolidu.
 
 <details>
 <summary>Tepsiliy telepler</summary>
@@ -196,13 +196,13 @@ Tëlëfon yardemchisi simsiz sazlash arqiliq qozghitilidu (bir qëtim jüplinidu
 
 ```mermaid
 Flowchart LR
-    you["Sizning bir ëghiz gëpingiz"] --> mika["Muka<br/>(tëlëfoningizda)"]
-    mika <--> model["Siz tallighan modël mulazimet teminligüchisi"]
-    mika --> screen["Arqa supa ëkrani<br/>Tëlëfon yardemchisi + qolayliq mulazimiti arqiliq ëkran oqush"] --> apps["Tëlëfondiki epler"]
-    mika --> web["Ichki torkörgü"] --> sites["Tor bëketler"]
-    mika --> data["Tëlëfon sanliq melumati<br/>Qisqa uchur, kalëndar, alaqidashlar…"]
-    mika --> box["Linux qum sanduqi"]
-    mika --> call["Tëlëfon<br/>Heqiqiy waqitliq awaz"]
+    you["Sizning bir ëghiz gëpingiz"] --> DIPANGKAR["Muka<br/>(tëlëfoningizda)"]
+    DIPANGKAR <--> model["Siz tallighan modël mulazimet teminligüchisi"]
+    DIPANGKAR --> screen["Arqa supa ëkrani<br/>Tëlëfon yardemchisi + qolayliq mulazimiti arqiliq ëkran oqush"] --> apps["Tëlëfondiki epler"]
+    DIPANGKAR --> web["Ichki torkörgü"] --> sites["Tor bëketler"]
+    DIPANGKAR --> data["Tëlëfon sanliq melumati<br/>Qisqa uchur, kalëndar, alaqidashlar…"]
+    DIPANGKAR --> box["Linux qum sanduqi"]
+    DIPANGKAR --> call["Tëlëfon<br/>Heqiqiy waqitliq awaz"]
 ```
 
 </details>
@@ -210,19 +210,19 @@ Flowchart LR
 ## Jama'et we töhpe qoshush
 
 - **Höjjetler**: barliq höjjetler we oqush tertipini [höjjetler munderijisi](../README.md) din körüng
-- **Pikir almashturush**: eptiki «Heqqide › aptor bilen alaqilishish» tin kodni sikanirlap aptorning ündidarini qoshung (izahatqa Mika dep yëzing); ündidar ishletmisingiz [X guruppa söhbiti](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL) ge qoshulsingiz bolidu
+- **Pikir almashturush**: eptiki «Heqqide › aptor bilen alaqilishish» tin kodni sikanirlap aptorning ündidarini qoshung (izahatqa DIPANGKAR dep yëzing); ündidar ishletmisingiz [X guruppa söhbiti](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL) ge qoshulsingiz bolidu
 - **Aptorgha egishish**: X [@wangzan101](https://x.com/wangzan101)
-- **Mesile inkas qilish**: [Issue yollang](https://github.com/wangzan101/Mika/issues/new/choose), eptiki «Heqqide › mesile inkas qilish» te di'agnoz uchurini qoshup ewetkili bolidu
+- **Mesile inkas qilish**: [Issue yollang](https://github.com/dipangkarmili76-ui/dipangkar1/issues/new/choose), eptiki «Heqqide › mesile inkas qilish» te di'agnoz uchurini qoshup ewetkili bolidu
 - **Töhpe qoshush**: eng asini melum bir ep yaki tor bëketke ishlitish bilimi toluqlap bërish (sap tëkist, kod yëzish kërek emes); kod töhpisimu qarshi ëlinidu, [töhpe qoshush qollanmisi](../../.github/CONTRIBUTING.zh-CN.md) gha qarang
 
-<p align="center"><a href="https://github.com/wangzan101/Mika"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star-card.ug-Latn.dark.svg" /><img src="../media/readme/star-card.ug-Latn.light.svg" width="640" alt="Eger Muka waqtingizni tëjep bergen bolsa, bir Star bësip qoyung, tëximu köp kishi uni tapalisun." /></picture></a></p>
+<p align="center"><a href="https://github.com/dipangkarmili76-ui/dipangkar1"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star-card.ug-Latn.dark.svg" /><img src="../media/readme/star-card.ug-Latn.light.svg" width="640" alt="Eger Muka waqtingizni tëjep bergen bolsa, bir Star bësip qoyung, tëximu köp kishi uni tapalisun." /></picture></a></p>
 
 ## Star History
 
-<a href="https://star-history.com/#wangzan101/Mika&Date">
+<a href="https://star-history.com/#dipangkarmili76-ui/dipangkar1&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=wangzan101/Mika&type=Date&theme=dark&v=20261125-2135" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=wangzan101/Mika&type=Date&v=20261125-2135" width="600" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dipangkarmili76-ui/dipangkar1&type=Date&theme=dark&v=20261125-2135" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=dipangkarmili76-ui/dipangkar1&type=Date&v=20261125-2135" width="600" />
   </picture>
 </a>
 
