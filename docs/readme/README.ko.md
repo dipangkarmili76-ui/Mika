@@ -1,10 +1,10 @@
-<!-- translated-from: README.md @ 4826ee1853c8 -->
+<!-- translated-from: README.md @ be725e06e311 -->
 
 <div align="center">
 
-<img src="../media/logo.png" alt="Mika" width="88" />
+<img src="../media/logo.svg" alt="DIPANGKAR" width="104" />
 
-# Mika
+# DIPANGKAR
 
 **휴대폰 속에 사는 AI 비서: 한마디만 하면 백그라운드에서 일을 끝내 줍니다.**
 

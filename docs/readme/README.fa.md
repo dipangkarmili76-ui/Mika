@@ -1,12 +1,12 @@
-<!-- translated-from: README.md @ 4826ee1853c8 -->
+<!-- translated-from: README.md @ be725e06e311 -->
 
 <div dir="rtl">
 
 <div align="center">
 
-<img src="../media/logo.png" alt="Mika" width="88" />
+<img src="../media/logo.svg" alt="DIPANGKAR" width="104" />
 
-# Mika
+# DIPANGKAR
 
 **دستیار هوش مصنوعی‌ای که در گوشی شما زندگی می‌کند: یک جمله بگویید تا کار را در پس‌زمینه انجام دهد.**
 

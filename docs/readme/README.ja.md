@@ -1,10 +1,10 @@
-<!-- translated-from: README.md @ 4826ee1853c8 -->
+<!-- translated-from: README.md @ be725e06e311 -->
 
 <div align="center">
 
-<img src="../media/logo.png" alt="Mika" width="88" />
+<img src="../media/logo.svg" alt="DIPANGKAR" width="104" />
 
-# Mika
+# DIPANGKAR
 
 **スマホの中に住む AI アシスタント。ひと言伝えれば、バックグラウンドで用事を片づけてくれます。**
 
