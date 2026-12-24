@@ -1,6 +1,7 @@
 package com.wangzan101.mika.download
 
 import com.wangzan101.mika.about.UpdateMirror
+import com.wangzan101.mika.about.MikaLinks
 import com.wangzan101.mika.voice.ondevice.VoicePackCatalog
 import org.junit.Assert.fail
 import org.junit.Test
@@ -8,12 +9,12 @@ import java.io.File
 
 class DownloadUrlsTest {
     private val mirrors = listOf(UpdateMirror("m", "GhFast", "https://ghfast.top/"))
-    private val release = "https://github.com/wangzan101/Mika/releases/download/voice-models-v1/sensevoice-small-int8--tokens.txt"
+    private val release = "https://github.com/dipangkarmili76-ui/dipangkar1/releases/download/voice-models-v1/sensevoice-small-int8--tokens.txt"
     private val upstream = "https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base/resolve/bb53ee204431c90d314c1cc08d28d23e5b7927cc/base-tokens.txt"
 
     /** 和更新原来的规则一模一样:官方附件,或「镜像前缀 + 官方地址」,都得是 .apk。 */
     @Test fun apkRulesUnchanged() {
-        val official = "https://github.com/wangzan101/Mika/releases/download/v0.2.0/Mika.apk"
+        val official = "https://github.com/dipangkarmili76-ui/dipangkar1/releases/download/v0.2.0/Mika.apk"
         DownloadUrls.requireTrusted(official, official, mirrors, ".apk")
         DownloadUrls.requireTrusted("https://ghfast.top/$official", official, mirrors, ".apk")
         DownloadUrls.requireTrusted(official.replace(".apk", ".APK"), official.replace(".apk", ".APK"), mirrors, ".apk")
@@ -23,15 +24,15 @@ class DownloadUrlsTest {
             "https://evil.test/$official" to mirrors,
             "https://ghfast.top/$official?x=1" to mirrors,
             "https://user:pass@ghfast.top/$official" to mirrors,
-            "https://ghfast.top/https://github.com/wangzan101/Mika/releases/download/v0.2.0/other.apk" to mirrors,
-            "https://ghfast.top/https://github.com/wangzan101/Mika/releases/tag/v0.2.0" to mirrors,
+            "https://ghfast.top/https://github.com/dipangkarmili76-ui/dipangkar1/releases/download/v0.2.0/other.apk" to mirrors,
+            "https://ghfast.top/https://github.com/dipangkarmili76-ui/dipangkar1/releases/tag/v0.2.0" to mirrors,
         )) rejects { DownloadUrls.requireTrusted(url, official, allowed, ".apk") }
         for (url in listOf(
             "http://github.com/wangzan101/Mika/releases/download/v0.2.0/Mika.apk",
             "https://github.com.evil.test/wangzan101/Mika/releases/download/v0.2.0/Mika.apk",
             "https://github.com/other/Mika/releases/download/v0.2.0/Mika.apk",
-            "https://github.com/wangzan101/Mika/releases/download/%2e%2e/%2E%2e/%2e%2e/%2e%2e/other/x.apk",
-            "https://github.com/wangzan101/Mika/releases/download/v0.2.0/Mika.zip",
+            "https://github.com/dipangkarmili76-ui/dipangkar1/releases/download/%2e%2e/%2E%2e/%2e%2e/%2e%2e/other/x.apk",
+            "https://github.com/dipangkarmili76-ui/dipangkar1/releases/download/v0.2.0/Mika.zip",
             "https://user:pass@github.com/wangzan101/Mika/releases/download/v0.2.0/Mika.apk",
             "https://github.com:8443/wangzan101/Mika/releases/download/v0.2.0/Mika.apk",
             // 语音包的上游主机不能拿来当更新包的官方地址。
