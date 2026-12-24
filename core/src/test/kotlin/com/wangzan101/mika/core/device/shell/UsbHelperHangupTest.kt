@@ -82,6 +82,48 @@ class UsbHelperHangupTest {
         }
     }
 
+    @Test(timeout = 10_000)
+    fun usbHelperStartupFailurePrintsCapturedDiagnostics() {
+        assumeTrue("requires a Linux host", System.getProperty("os.name").startsWith("Linux"))
+        val tools = ProcessBuilder("sh", "-c", "command -v nohup >/dev/null && command -v setsid >/dev/null").start()
+        assumeTrue("requires nohup and setsid", tools.waitFor(5, TimeUnit.SECONDS) && tools.exitValue() == 0)
+
+        val dir = temporary.root
+        val bin = temporary.newFolder("failure-bin")
+        fun executable(name: String, body: String) {
+            File(bin, name).apply {
+                writeText("#!/bin/sh\\n$body\\n")
+                assertTrue("make $name executable", setExecutable(true))
+            }
+        }
+        executable("id", "[ \"${'
+        val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(3)
+        while (System.nanoTime() < deadline) {
+            if (condition()) return true
+            Thread.sleep(20)
+        }
+        return condition()
+    }
+}
+}1\" = -u ] || exit 1; printf '2000\\n'")
+        executable("pidof", "exit 1")
+        executable("app_process", "echo 'simulated helper startup error' >&2; exit 23")
+        val apk = temporary.newFile("failure.apk")
+        val script = File(dir, "usb-failure.sh").apply {
+            writeText(HelperHandoff.usbScript(apk.path, "com.wangzan101.mika", 10234, "pin", "failure-nonce", path))
+        }
+        val launcher = ProcessBuilder("sh", script.path).apply {
+            environment()["PATH"] = bin.path + File.pathSeparator + environment()["PATH"]
+            redirectErrorStream(true)
+        }.start()
+        launcher.outputStream.close()
+        assertTrue("failure script finishes", launcher.waitFor(6, TimeUnit.SECONDS))
+        val output = launcher.inputStream.bufferedReader().readText()
+        assertEquals(output, 1, launcher.exitValue())
+        assertTrue("script explains that startup failed", output.contains("Mika helper did not start"))
+        assertTrue("script prints the captured app_process error", output.contains("simulated helper startup error"))
+        assertTrue("diagnostic log remains available", File(script.path + ".log").isFile)
+    }
     private fun await(condition: () -> Boolean): Boolean {
         val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(3)
         while (System.nanoTime() < deadline) {
