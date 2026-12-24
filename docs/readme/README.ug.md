@@ -1,4 +1,4 @@
-<!-- translated-from: README.md @ 517bca8fd55d -->
+<!-- translated-from: README.md @ e07afa1514f7 -->
 
 <div dir="rtl">
 
@@ -12,12 +12,12 @@
 
 ئەپلەرنى مەشغۇلات قىلىش، تور كۆرۈش، كود ئىجرا قىلىش، رەسىم ۋە سىن ھاسىل قىلىش، تېلېفون قوبۇل قىلىش ۋە تېلېفون قىلىش، تېلېفون سانلىق مەلۇماتلىرىنى ئوقۇش ۋە يېزىش قاتارلىقلارنىڭ ھەممىسىنى قىلالايدۇ. ئۇ كۆرۈنمەيدىغان ئارقا سۇپا ئېكرانىدا ئىشلەيدۇ، سىز تېلېفونىڭىزنى ئادەتتىكىدەك ئىشلىتىۋېرىسىز.
 
-<a href="https://github.com/wangzan101/Mika/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/download.ug.dark.svg" /><img src="../media/readme/download.ug.light.svg" height="102" alt="APK چۈشۈرۈش" /></picture></a>&nbsp;<a href="https://github.com/wangzan101/Mika"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star.ug.dark.svg" /><img src="../media/readme/star.ug.light.svg" height="102" alt="Star" /></picture></a>
+<a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/download.ug.dark.svg" /><img src="../media/readme/download.ug.light.svg" height="102" alt="APK چۈشۈرۈش" /></picture></a>&nbsp;<a href="https://github.com/dipangkarmili76-ui/dipangkar1"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star.ug.dark.svg" /><img src="../media/readme/star.ug.light.svg" height="102" alt="Star" /></picture></a>
 
 <sub>Android 10+ · ئوچۇق كودلۇق ۋە ھەقسىز · مۇلازىمېتىر يوق · Root كېرەك ئەمەس</sub><br/>
 <sub><a href="#ئۈچ-قەدەمدە-باشلاش">ئۈچ قەدەمدە باشلاش ↓</a> · <a href="../README.md">ھۆججەتلەر</a></sub>
 
-<a href="https://github.com/wangzan101/Mika"><img src="https://img.shields.io/github/stars/wangzan101/Mika?style=flat&logo=github&label=Star&color=FFD700" alt="Star" /></a> <a href="https://github.com/wangzan101/Mika/releases"><img src="https://img.shields.io/github/downloads/wangzan101/Mika/total?label=downloads&color=2ea043" alt="چۈشۈرۈلۈش سانى" /></a> <a href="https://github.com/wangzan101/Mika/releases/latest"><img src="https://img.shields.io/github/v/release/wangzan101/Mika?include_prereleases&label=version" alt="نەشر" /></a> <a href="https://trendshift.io/repositories/326940#achievements"><img src="https://img.shields.io/badge/Trendshift-%231%20Kotlin%20daily%20%26%20weekly-555" alt="Trendshift" /></a>
+<a href="https://github.com/dipangkarmili76-ui/dipangkar1"><img src="https://img.shields.io/github/stars/wangzan101/DIPANGKAR?style=flat&logo=github&label=Star&color=FFD700" alt="Star" /></a> <a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases"><img src="https://img.shields.io/github/downloads/wangzan101/DIPANGKAR/total?label=downloads&color=2ea043" alt="چۈشۈرۈلۈش سانى" /></a> <a href="https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest"><img src="https://img.shields.io/github/v/release/wangzan101/DIPANGKAR?include_prereleases&label=version" alt="نەشر" /></a> <a href="https://trendshift.io/repositories/326940#achievements"><img src="https://img.shields.io/badge/Trendshift-%231%20Kotlin%20daily%20%26%20weekly-555" alt="Trendshift" /></a>
 
 <img src="../media/readme/hero.webp" width="100%" alt="مۇكانى تونۇشتۇرۇش كارتونى: ئاۋۋال مۇكا بەلگىسى ۋە «تېلېفونىڭىزدا ياشايدىغان AI ياردەمچى» دېگەن خەت چىقىدۇ؛ ئاندىن «ئەتراپتىكى ئۈچ سۈتلۈك چاي دۇكىنىنى سېلىشتۇرۇپ جەدۋەل قىلىپ بەر» دەپ بىر ئېغىز دېيىلىدۇ، سىز تېلېفونىڭىزنى ئادەتتىكىدەك كۆرۈۋېرىسىز، مۇكا ئارقا سۇپا ئېكرانىدا تاماق يەتكۈزۈش ئەپىنى ئېچىپ دۇكانلارنىڭ باھاسىنى بىر-بىرلەپ سېلىشتۇرۇپ، جەدۋەل قىلىپ سۆھبەتكە قايتۇرىدۇ؛ ئۇنىڭدىن كېيىن ھەقىقىي تېلېفوندا ئېلىنغان ئۈچ ئېكران سىنى: توردا ئىككى تېلېفوننى سېلىشتۇرۇپ جەدۋەل قىلىش، 小红书 تىكى تىزىملىككە قاراپ 大众点评 تە ئۈچ دۇكاننى ساقلىۋېلىش، ھېسابات تالونىغا قاراپ چىقىم دىئاگراممىسى سىزىش؛ ئاخىرىدا ئۇ قىلالايدىغان سەككىز تۈرلۈك ئىش" />
 
@@ -66,7 +66,7 @@
 <tr>
 <td align="center" valign="top"><img src="../media/readme/phone-auto-answer.webp" width="220" alt="AI تېلېفونىنىڭ قوبۇل قىلىش بېتى: كەلگەن چاقىرىقنى ئاپتوماتىك قوبۇل قىلىش تەييار تۇرۇۋاتىدۇ، قوبۇل قىلىش دائىرىسى، قوبۇل قىلىشتىن بۇرۇنقى كۈتۈش ۋاقتى، ھەمىشە ئۆزىڭىز قوبۇل قىلىدىغانلار، باشلىنىش سۆزى ۋە AI غا تاپىلايدىغان گەپلەرنى تەڭشىگىلى بولىدۇ" /><br/><b>كەلگەن چاقىرىقنى ئۇ سىزنىڭ ئورنىڭىزدا قوبۇل قىلىدۇ، ئىش بېجىرىش تېلېفونىنى ئۇ سىزنىڭ ئورنىڭىزدا قىلىدۇ</b><br/><sub>تېلېفون ئۈزۈلگەندىن كېيىن سىزگە قىسقىچە مەزمۇن ۋە قىلىدىغان ئىشلارنى بېرىدۇ</sub></td>
 <td align="center" valign="top"><img src="../media/readme/data-app-usage.webp" width="220" alt="«يېقىنقى 7 كۈندە مەن ئەڭ كۆپ ئىشلەتكەن ئەپلەر قايسىلار» دەپ سورايسىز، مۇكا تېلېفوننىڭ ئىشلىتىش ۋاقتىنى بىۋاسىتە ئوقۇپ، بىر قانچە سېكۇنتتا رەت تەرتىپىنى چىقىرىدۇ" /><br/><b>«يېقىنقى 7 كۈندە مەن ئەڭ كۆپ ئىشلەتكەن ئەپلەر قايسىلار؟»</b><br/><sub>ئەپنى ئاچمايلا، بىر قانچە سېكۇنتتا رەت تەرتىپىنى چىقىرىدۇ</sub></td>
-<td align="center" valign="top"><img src="../media/readme/auto-daily-issues.webp" width="220" alt="«ھەر كۈنى ئەتىگەن سائەت 8 دە GitHub تىكى wangzan101/Mika دا يېڭى ئېچىلغان issue لارغا قاراپ، bug لارنى تاللاپ تەرتىپكە تىزىپ ماڭا ئەۋەت» دەيسىز، مۇكا تەرتىپكە تىزىش قائىدىسىنى بېكىتىپ، قەرەللىك ۋەزىپىنىڭ ھەر كۈنى 08:00 دە ئىجرا بولىدىغانلىقىنى جەزملەيدۇ" /><br/><b>«ھەر كۈنى سائەت 8 دە يېڭى ئېچىلغان issue لارغا قاراپ، bug لارنى تاللاپ تەرتىپكە تىز»</b><br/><sub>قەرەللىك ۋەزىپە قۇرۇپ، ۋاقتى كەلگەندە ئۆزى ئىجرا قىلىدۇ</sub></td>
+<td align="center" valign="top"><img src="../media/readme/auto-daily-issues.webp" width="220" alt="«ھەر كۈنى ئەتىگەن سائەت 8 دە GitHub تىكى wangzan101/DIPANGKAR دا يېڭى ئېچىلغان issue لارغا قاراپ، bug لارنى تاللاپ تەرتىپكە تىزىپ ماڭا ئەۋەت» دەيسىز، مۇكا تەرتىپكە تىزىش قائىدىسىنى بېكىتىپ، قەرەللىك ۋەزىپىنىڭ ھەر كۈنى 08:00 دە ئىجرا بولىدىغانلىقىنى جەزملەيدۇ" /><br/><b>«ھەر كۈنى سائەت 8 دە يېڭى ئېچىلغان issue لارغا قاراپ، bug لارنى تاللاپ تەرتىپكە تىز»</b><br/><sub>قەرەللىك ۋەزىپە قۇرۇپ، ۋاقتى كەلگەندە ئۆزى ئىجرا قىلىدۇ</sub></td>
 </tr>
 </table>
 
@@ -85,22 +85,22 @@
 
 <table>
 <tr>
-<td align="center" width="26%"><img src="../media/readme/remote-wechat.webp" width="180" alt="ئۈندىداردا مۇكاغا «GitHub تىكى wangzan101/Mika ئامبىرىنىڭ ھازىر قانچە star بارلىقىغا قاراپ، ئېكران كەسمىسىنى ماڭا ئەۋەت» دەپ يازىسىز، مۇكا ئارقا سۇپىدا تەكشۈرۈپ بولۇپ، تېكىست ۋە ئېكران كەسمىسىنى ئۈندىدارغا قايتۇرىدۇ" /><br/><b>سىرتتا بولسىڭىز، ئۈندىداردا بىر ئېغىز يېزىپ قويۇڭ</b><br/><sub>نەتىجە ئۈندىدارغا قايتۇرۇلىدۇ؛ Feishu دىمۇ ئوخشاش</sub></td>
+<td align="center" width="26%"><img src="../media/readme/remote-wechat.webp" width="180" alt="ئۈندىداردا مۇكاغا «GitHub تىكى wangzan101/DIPANGKAR ئامبىرىنىڭ ھازىر قانچە star بارلىقىغا قاراپ، ئېكران كەسمىسىنى ماڭا ئەۋەت» دەپ يازىسىز، مۇكا ئارقا سۇپىدا تەكشۈرۈپ بولۇپ، تېكىست ۋە ئېكران كەسمىسىنى ئۈندىدارغا قايتۇرىدۇ" /><br/><b>سىرتتا بولسىڭىز، ئۈندىداردا بىر ئېغىز يېزىپ قويۇڭ</b><br/><sub>نەتىجە ئۈندىدارغا قايتۇرۇلىدۇ؛ Feishu دىمۇ ئوخشاش</sub></td>
 <td align="center" width="74%"><img src="../media/readme/remote-computer.webp" width="700" alt="سول تەرەپتە كومپيۇتېردىكى Claude بىر ئېغىز گەپ بىلەن ئىش تاپشۇرىدۇ، ئوڭ تەرەپتە تېلېفوندىكى مۇكا ئارقا سۇپا ئېكرانىدا 汽车之家 نى ئېچىپ SUV سېتىلىش رەت تەرتىپىنى تەكشۈرىدۇ، نەتىجە كومپيۇتېرغا قايتىدۇ" /><br/><b>كومپيۇتېردىكى AI ياردەمچىمۇ ئىش تاپشۇرالايدۇ</b><br/><sub>Claude Code ياكى Codex قا بىر ئېغىز دېسىڭىزلا، ئىش تېلېفوندا باشلىنىدۇ (<a href="../computer.md">مۇكانى كومپيۇتېردىن ئىشلىتىش</a>)</sub></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<th colspan="2" align="center">🤖 Any AI product can call Mika</th>
+<th colspan="2" align="center">🤖 Any AI product can call DIPANGKAR</th>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-doubao.webp" width="360" alt="In Doubao, say &quot;use Mika MCP, open Settings and look up this phone's model&quot;; Mika opens Settings in the background and replies with the model, system, chip, memory and storage" /><br/><b>Doubao</b><br/><sub>"Open Settings and tell me this phone's model"</sub></td>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-workbuddy.webp" width="360" alt="In WorkBuddy, say &quot;use Mika MCP to open Xiaohongshu and see what's there&quot;; Mika opens the app and lists the posts on the feed" /><br/><b>WorkBuddy</b><br/><sub>"Open Xiaohongshu and see what's there"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-doubao.webp" width="360" alt="In Doubao, say &quot;use DIPANGKAR MCP, open Settings and look up this phone's model&quot;; DIPANGKAR opens Settings in the background and replies with the model, system, chip, memory and storage" /><br/><b>Doubao</b><br/><sub>"Open Settings and tell me this phone's model"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-workbuddy.webp" width="360" alt="In WorkBuddy, say &quot;use DIPANGKAR MCP to open Xiaohongshu and see what's there&quot;; DIPANGKAR opens the app and lists the posts on the feed" /><br/><b>WorkBuddy</b><br/><sub>"Open Xiaohongshu and see what's there"</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-today.webp" width="180" alt="In Today, say &quot;open the first three jobs and just say hi&quot;; Mika opens each job on the app, greets the recruiter and moves on, then reports all three as delivered" /><br/><b>Today</b><br/><sub>"Open the first three jobs and say hi"</sub></td>
-<td align="center" valign="top" width="50%"><img src="../media/readme/remote-manus.webp" width="180" alt="In Manus, ask to send a message to a test group; Mika opens WeChat, finds the group, sends the message and confirms it appeared" /><br/><b>Manus</b><br/><sub>"Send a message to the test group on WeChat"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-today.webp" width="180" alt="In Today, say &quot;open the first three jobs and just say hi&quot;; DIPANGKAR opens each job on the app, greets the recruiter and moves on, then reports all three as delivered" /><br/><b>Today</b><br/><sub>"Open the first three jobs and say hi"</sub></td>
+<td align="center" valign="top" width="50%"><img src="../media/readme/remote-manus.webp" width="180" alt="In Manus, ask to send a message to a test group; DIPANGKAR opens WeChat, finds the group, sends the message and confirms it appeared" /><br/><b>Manus</b><br/><sub>"Send a message to the test group on WeChat"</sub></td>
 </tr>
 </table>
 
@@ -112,14 +112,14 @@
 
 ## ئۈچ قەدەمدە باشلاش
 
-1. **ئورنىتىش**: [Releases](https://github.com/wangzan101/Mika/releases/latest) تىن APK نى چۈشۈرۈڭ.
+1. **ئورنىتىش**: [Releases](https://github.com/dipangkarmili76-ui/dipangkar1/releases/latest) تىن APK نى چۈشۈرۈڭ.
 2. **مودېل ئۇلاش**: تەڭشەك › مودېل دېگەن يەرگە بىر API Key تولدۇرۇڭ، ياكى ChatGPT، xAI، OpenRouter ھېساباتى بىلەن بىۋاسىتە كىرىڭ ([مودېل ۋە كىرىش](../models.md)). مودېل ھەققى مۇلازىمەت تەمىنلىگۈچىنىڭ باھاسى بويىچە ھېسابلىنىدۇ، مۇكا ئۆزى پۇل ئالمايدۇ.
 3. **ئەپلەرنى مەشغۇلات قىلدۇرۇش**: تەڭشەكتىكى «تېلېفون مەشغۇلاتىنى تەڭشەش» يېتەكچىسى بويىچە، تېلېفوندا سىمسىز سازلاشنى بىر قېتىم جۈپلەڭ ([تەڭشەش قوللانمىسى](../setup-guide.md)). پەقەت سۆھبەتلىشىش، تور كۆرۈش ۋە ھۆججەت بىر تەرەپ قىلىش ئۈچۈنلا ئىشلەتسىڭىز، بۇ قەدەمنى ئاتلاپ ئۆتسىڭىز بولىدۇ.
 
 ئاندىن مۇنداق دەپ بېقىڭ: «ئەتە ئەتىگەن 9:40 ۋە 10:00 گە قوڭغۇراقلىق سائەت توغرىلاپ بەر».
 
 > 💡 يېنىڭىزدا كومپيۇتېر بارمۇ؟ تۆۋەندىكى جۈملىنى كومپيۇتېردىكى AI ياردەمچىگە ئەۋەتسىڭىز، ئۇ سىزگە ئورنىتىپ بېرىدۇ:<br/>
-> `请按 https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.md 的步骤，帮我把 Mika 安装到通过 USB 连着的安卓手机上。`
+> `请按 https://github.com/dipangkarmili76-ui/dipangkar1/blob/main/docs/install-with-agent.md 的步骤，帮我把 DIPANGKAR 安装到通过 USB 连着的安卓手机上。`
 
 ## يەنە بۇلارمۇ بار
 
@@ -156,7 +156,7 @@
 
 ## قايسى تېلېفونلاردا ئىشلەتكىلى بولىدۇ
 
-Android 10 دىن باشلاپ سۆھبەتلىشىش، تور كۆرۈش ۋە ھۆججەت بىر تەرەپ قىلىشقا بولىدۇ؛ ئەپلەرنى مەشغۇلات قىلىش ئۈچۈن Android 12 كېرەك، **Android 14+ تەۋسىيە قىلىنىدۇ**. تېلېفونىڭىزنىڭ ماس كېلىدىغان-كەلمەيدىغانلىقىنى بىلمەمسىز؟ تەڭشەك › تېلېفون مەشغۇلاتى › **ماسلىشىشچانلىقنى ئۆزىنى تەكشۈرۈش** نى ئىجرا قىلىڭ، بىر مىنۇتتەك ۋاقىتتا تۈگەيدۇ، نەتىجىنى بىر چېكىپلا [بىزگە ئىنكاس قىلسىڭىز](https://github.com/wangzan101/Mika/issues/new?template=device-report.yml) بولىدۇ.
+Android 10 دىن باشلاپ سۆھبەتلىشىش، تور كۆرۈش ۋە ھۆججەت بىر تەرەپ قىلىشقا بولىدۇ؛ ئەپلەرنى مەشغۇلات قىلىش ئۈچۈن Android 12 كېرەك، **Android 14+ تەۋسىيە قىلىنىدۇ**. تېلېفونىڭىزنىڭ ماس كېلىدىغان-كەلمەيدىغانلىقىنى بىلمەمسىز؟ تەڭشەك › تېلېفون مەشغۇلاتى › **ماسلىشىشچانلىقنى ئۆزىنى تەكشۈرۈش** نى ئىجرا قىلىڭ، بىر مىنۇتتەك ۋاقىتتا تۈگەيدۇ، نەتىجىنى بىر چېكىپلا [بىزگە ئىنكاس قىلسىڭىز](https://github.com/dipangkarmili76-ui/dipangkar1/issues/new?template=device-report.yml) بولىدۇ.
 
 <details>
 <summary>تەپسىلىي تەلەپلەر</summary>
@@ -198,13 +198,13 @@ Android 10 دىن باشلاپ سۆھبەتلىشىش، تور كۆرۈش ۋە �
 
 ```mermaid
 flowchart LR
-    you["سىزنىڭ بىر ئېغىز گېپىڭىز"] --> mika["مۇكا<br/>(تېلېفونىڭىزدا)"]
-    mika <--> model["سىز تاللىغان مودېل مۇلازىمەت تەمىنلىگۈچىسى"]
-    mika --> screen["ئارقا سۇپا ئېكرانى<br/>تېلېفون ياردەمچىسى + قولايلىق مۇلازىمىتى ئارقىلىق ئېكران ئوقۇش"] --> apps["تېلېفوندىكى ئەپلەر"]
-    mika --> web["ئىچكى توركۆرگۈ"] --> sites["تور بېكەتلەر"]
-    mika --> data["تېلېفون سانلىق مەلۇماتى<br/>قىسقا ئۇچۇر، كالېندار، ئالاقىداشلار…"]
-    mika --> box["Linux قۇم ساندۇقى"]
-    mika --> call["تېلېفون<br/>ھەقىقىي ۋاقىتلىق ئاۋاز"]
+    you["سىزنىڭ بىر ئېغىز گېپىڭىز"] --> DIPANGKAR["مۇكا<br/>(تېلېفونىڭىزدا)"]
+    DIPANGKAR <--> model["سىز تاللىغان مودېل مۇلازىمەت تەمىنلىگۈچىسى"]
+    DIPANGKAR --> screen["ئارقا سۇپا ئېكرانى<br/>تېلېفون ياردەمچىسى + قولايلىق مۇلازىمىتى ئارقىلىق ئېكران ئوقۇش"] --> apps["تېلېفوندىكى ئەپلەر"]
+    DIPANGKAR --> web["ئىچكى توركۆرگۈ"] --> sites["تور بېكەتلەر"]
+    DIPANGKAR --> data["تېلېفون سانلىق مەلۇماتى<br/>قىسقا ئۇچۇر، كالېندار، ئالاقىداشلار…"]
+    DIPANGKAR --> box["Linux قۇم ساندۇقى"]
+    DIPANGKAR --> call["تېلېفون<br/>ھەقىقىي ۋاقىتلىق ئاۋاز"]
 ```
 
 </details>
@@ -212,19 +212,19 @@ flowchart LR
 ## جامائەت ۋە تۆھپە قوشۇش
 
 - **ھۆججەتلەر**: بارلىق ھۆججەتلەر ۋە ئوقۇش تەرتىپىنى [ھۆججەتلەر مۇندەرىجىسى](../README.md) دىن كۆرۈڭ
-- **پىكىر ئالماشتۇرۇش**: ئەپتىكى «ھەققىدە › ئاپتور بىلەن ئالاقىلىشىش» تىن كودنى سىكانىرلاپ ئاپتورنىڭ ئۈندىدارىنى قوشۇڭ (ئىزاھاتقا Mika دەپ يېزىڭ)؛ ئۈندىدار ئىشلەتمىسىڭىز [X گۇرۇپپا سۆھبىتى](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL) گە قوشۇلسىڭىز بولىدۇ
+- **پىكىر ئالماشتۇرۇش**: ئەپتىكى «ھەققىدە › ئاپتور بىلەن ئالاقىلىشىش» تىن كودنى سىكانىرلاپ ئاپتورنىڭ ئۈندىدارىنى قوشۇڭ (ئىزاھاتقا DIPANGKAR دەپ يېزىڭ)؛ ئۈندىدار ئىشلەتمىسىڭىز [X گۇرۇپپا سۆھبىتى](https://x.com/i/chat/group_join/g2116926829198246025/48B52j5svL) گە قوشۇلسىڭىز بولىدۇ
 - **ئاپتورغا ئەگىشىش**: X [@wangzan101](https://x.com/wangzan101)
-- **مەسىلە ئىنكاس قىلىش**: [Issue يوللاڭ](https://github.com/wangzan101/Mika/issues/new/choose)، ئەپتىكى «ھەققىدە › مەسىلە ئىنكاس قىلىش» تە دىئاگنوز ئۇچۇرىنى قوشۇپ ئەۋەتكىلى بولىدۇ
+- **مەسىلە ئىنكاس قىلىش**: [Issue يوللاڭ](https://github.com/dipangkarmili76-ui/dipangkar1/issues/new/choose)، ئەپتىكى «ھەققىدە › مەسىلە ئىنكاس قىلىش» تە دىئاگنوز ئۇچۇرىنى قوشۇپ ئەۋەتكىلى بولىدۇ
 - **تۆھپە قوشۇش**: ئەڭ ئاسىنى مەلۇم بىر ئەپ ياكى تور بېكەتكە ئىشلىتىش بىلىمى تولۇقلاپ بېرىش (ساپ تېكىست، كود يېزىش كېرەك ئەمەس)؛ كود تۆھپىسىمۇ قارشى ئېلىنىدۇ، [تۆھپە قوشۇش قوللانمىسى](../../.github/CONTRIBUTING.zh-CN.md) غا قاراڭ
 
-<p align="center"><a href="https://github.com/wangzan101/Mika"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star-card.ug.dark.svg" /><img src="../media/readme/star-card.ug.light.svg" width="640" alt="ئەگەر مۇكا ۋاقتىڭىزنى تېجەپ بەرگەن بولسا، بىر Star بېسىپ قويۇڭ، تېخىمۇ كۆپ كىشى ئۇنى تاپالىسۇن." /></picture></a></p>
+<p align="center"><a href="https://github.com/dipangkarmili76-ui/dipangkar1"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/readme/star-card.ug.dark.svg" /><img src="../media/readme/star-card.ug.light.svg" width="640" alt="ئەگەر مۇكا ۋاقتىڭىزنى تېجەپ بەرگەن بولسا، بىر Star بېسىپ قويۇڭ، تېخىمۇ كۆپ كىشى ئۇنى تاپالىسۇن." /></picture></a></p>
 
 ## Star History
 
-<a href="https://star-history.com/#wangzan101/Mika&Date">
+<a href="https://star-history.com/#dipangkarmili76-ui/dipangkar1&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=wangzan101/Mika&type=Date&theme=dark&v=20261125-2135" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=wangzan101/Mika&type=Date&v=20261125-2135" width="600" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dipangkarmili76-ui/dipangkar1&type=Date&theme=dark&v=20261125-2135" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=dipangkarmili76-ui/dipangkar1&type=Date&v=20261125-2135" width="600" />
   </picture>
 </a>
 
