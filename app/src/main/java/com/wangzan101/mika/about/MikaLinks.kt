@@ -5,7 +5,7 @@ import java.net.URLEncoder
 /** DIPANGKAR public project links: repository, feedback, and update source. */
 object MikaLinks {
     const val REPO = "https://github.com/dipangkarmili76-ui/dipangkar1"
-    const val REPO_LABEL = "github.com/wangzan101/Mika"
+    const val REPO_LABEL = "github.com/dipangkarmili76-ui/dipangkar1"
     const val README = "$REPO#readme"
     const val RELEASES = "$REPO/releases"
     const val NEW_ISSUE = "$REPO/issues/new"

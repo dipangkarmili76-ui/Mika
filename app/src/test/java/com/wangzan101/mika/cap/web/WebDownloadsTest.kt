@@ -28,6 +28,7 @@ import org.junit.rules.TemporaryFolder
 import java.io.File
 import java.nio.file.Files
 import java.util.concurrent.TimeUnit
+import java.util.concurrent.CopyOnWriteArrayList
 import com.wangzan101.mika.core.workspace.SandboxTree
 
 class WebDownloadsTest {
@@ -35,7 +36,7 @@ class WebDownloadsTest {
     private val server = MockWebServer()
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private lateinit var ws: File
-    private val cookieCalls = mutableListOf<String>()
+    private val cookieCalls = CopyOnWriteArrayList<String>()
 
     /** 测试服务器在本机:只放行它自己,别的地址照真机规则(本机、局域网都不许)。 */
     private fun allowServer(url: String): String? =
