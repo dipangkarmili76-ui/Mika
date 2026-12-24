@@ -123,14 +123,25 @@ object HelperHandoff {
             |  echo "Mika was updated or reinstalled. Open Mika once, then run this command again."
             |  exit 1
             |fi
-            |n=${quote(nonce)}
-            |(echo "${'$'}n" | CLASSPATH=${quote(apkPath)} nohup setsid app_process /system/bin --nice-name=$name $HELPER_CLASS ${quote(packageName)} $appUid ${quote(certPin)} >/dev/null 2>&1 &)
+            |for tool in nohup setsid app_process pidof; do
+            |  if ! command -v "${'$'}tool" >/dev/null 2>&1; then
+            |    echo "Required Android command is missing: ${'$'}tool"
+            |    exit 1
+            |  fi
+            |done
+            |log=${quote("$scriptPath.log")}
+            |> "${'$'}log" 2>/dev/null
+            |n=${'$'}{quote(nonce)}
+            |(printf '%s\n' "${'$'}n" | CLASSPATH=${quote(apkPath)} nohup setsid app_process /system/bin --nice-name=$name $HELPER_CLASS ${quote(packageName)} $appUid ${quote(certPin)} >"${'$'}log" 2>&1 &)
             |sleep 2
             |if pidof $name >/dev/null 2>&1; then
+            |  rm -f "${'$'}log"
             |  echo "Mika helper starting... Open Mika to confirm phone control is ready."
             |  echo "On most phones it keeps running after you unplug the cable. After a phone restart, or if phone control stopped after unplugging, plug in and run this command again."
             |else
-            |  echo "Mika helper did not start. Open Mika once, then run this command again."
+            |  echo "Mika helper did not start. Startup diagnostics:"
+            |  if [ -s "${'$'}log" ]; then cat "${'$'}log"; else echo "The helper exited without writing an error. Check that Mika is open and up to date, then copy a fresh USB command from its setup screen."; fi
+            |  echo "Diagnostic log: ${'$'}log"
             |  exit 1
             |fi
             |""".trimMargin()
