@@ -132,7 +132,7 @@ object HelperHandoff {
             |log=${quote("$scriptPath.log")}
             |> "${'$'}log" 2>/dev/null
             |n=${'$'}{quote(nonce)}
-            |(printf '%s\\n' "${'$'}n" | CLASSPATH=${quote(apkPath)} nohup setsid app_process /system/bin --nice-name=$name $HELPER_CLASS ${quote(packageName)} $appUid ${quote(certPin)} >"${'$'}log" 2>&1 &)
+            |(printf '%s\n' "${'$'}n" | CLASSPATH=${quote(apkPath)} nohup setsid app_process /system/bin --nice-name=$name $HELPER_CLASS ${quote(packageName)} $appUid ${quote(certPin)} >"${'$'}log" 2>&1 &)
             |sleep 2
             |if pidof $name >/dev/null 2>&1; then
             |  rm -f "${'$'}log"
