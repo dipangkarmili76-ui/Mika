@@ -91,7 +91,7 @@ class UsbHelperHangupTest {
         val bin = temporary.newFolder("failure-bin")
         fun executable(name: String, body: String) {
             File(bin, name).apply {
-                writeText("#!/bin/sh\\n$body\\n")
+                writeText("#!/bin/sh\n$body\n")
                 assertTrue("make $name executable", setExecutable(true))
             }
         }
